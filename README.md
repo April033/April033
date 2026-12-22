@@ -1,5 +1,6 @@
 Nishtha Mathur
-**TL;DR** — Computer Engineering undergraduate. Curious about how technology works, obsessed with turning ideas into things people can actually use. Currently exploring software development, Python and machine learning.
+**TL;DR** 
+Computer Engineering undergraduate. Curious about how technology works, obsessed with turning ideas into things people can actually use. Currently exploring software development, Python and machine learning.
 
 ### What I'm interested in
 - Building practical software, not just following tutorials.
